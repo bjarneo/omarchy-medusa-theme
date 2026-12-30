@@ -34,4 +34,4 @@ For a wide screen, open the [`ultrawide` release](https://github.com/bjarneo/oma
 
 ## Preview
 
-![Medusa desktop with an earlier wallpaper](preview.jpg)
+[![Medusa with btop, Pixeltop and Cliamp on the Gaze wallpaper](preview.png)](preview.png)
