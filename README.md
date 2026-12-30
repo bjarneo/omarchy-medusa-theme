@@ -2,7 +2,7 @@
 
 A strange, green and violet theme for [Omarchy](https://omarchy.org/). It has seven scenes from the myth of Medusa in two looks: a dark film, and a terminal full of green and violet characters. Each film wallpaper has a silent intro that settles into the desktop image.
 
-![All sixteen wallpapers of the theme](screenshots/gallery.webp)
+![The seven scenes in the film look and in the character look](screenshots/gallery.webp)
 
 ## Install
 
@@ -28,12 +28,10 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 | Shield: [film](backgrounds/07-shield.webp), [characters](backgrounds/14-shield-characters.webp) | A bronze shield shows her face. | The empty bronze becomes clear, and the face looks up. [Play](backgrounds/intros/07-shield.mp4) |
 | Pegasus: [film](backgrounds/08-pegasus.webp), [characters](backgrounds/15-pegasus-characters.webp) | A black winged horse rises from dark water. | The horse stands up and opens its wings. [Play](backgrounds/intros/08-pegasus.mp4) |
 
-These 14 WebP images measure 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
-
-The theme also has the two original wallpapers: [Medusa](backgrounds/02-medusa.png) and [Blocks](backgrounds/16-blocks.jpg).
+Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
 
 For a wide screen, open the [`ultrawide` release](https://github.com/bjarneo/omarchy-medusa-theme/releases/tag/ultrawide). Each of the seven scenes has a 21:9 file of 5160 × 2160 pixels and a 32:9 file of 7680 × 2160 pixels in both looks.
 
 ## Preview
 
-![Medusa desktop with the original wallpaper](preview.jpg)
+![Medusa desktop with an earlier wallpaper](preview.jpg)
